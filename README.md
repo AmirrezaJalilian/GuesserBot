@@ -12,7 +12,7 @@
  - /giftcart -> gift your cart to another user
 
 ## setup:
- - git clone https://github.com/AmirrezaJalilian/GuesserBot
+ - git clone https://github.com/AmirrezaJalilian/GuesserBot.git
  - cd GuesserBot
  - pip install python-telegram-bot
  - python bot.py

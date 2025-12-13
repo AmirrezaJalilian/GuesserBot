@@ -1,10 +1,12 @@
 from telegram.ext import ApplicationBuilder,CommandHandler
 
-from db import TOKEN
 from command.start import start
 from command.guess import guess
 from command.mycarts import mycarts
 from command.giftcart import giftcart
+from database.cart import carts
+
+TOKEN = ""
 
 def main():
     

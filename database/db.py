@@ -1,6 +1,7 @@
 
 import json
-import random
+
+import string , secrets 
 
 utf_8 = "utf-8"
 
@@ -142,15 +143,10 @@ class DB:
         """
         input: Nothing
         
-        output: randon id for example: 0c_0q8o10a7i10a
+        output: randon id
         """
-        id = '0c_'
-        alph='qwertyuiopasdfghjklzxcvbnm'
-        for i in range(5):
-            m = random.randint(i,26)
-            id+=str(m)
-            id+=alph[m]
-        return id
+        a = string.ascii_lowercase + string.digits
+        return f"0c_{"".join(secrets.choice(a) for _ in range(5))}"
 
 # Add SQLite In Another Updates
 

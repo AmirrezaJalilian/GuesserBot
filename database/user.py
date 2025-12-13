@@ -78,10 +78,10 @@ def getUserByUserId(user_id):
     """
     us = getUsers()
     for user in us:
-        if str(user) == user_id:
+        if str(user) == str(user_id):
             return {
                 'id': user_id,
-                'name': us[str(user)]['name'],
+                'username': us[str(user)]['username'],
                 'inventory': us[str(user)]['inventory']
             }
 
